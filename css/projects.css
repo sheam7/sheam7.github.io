@@ -1,0 +1,143 @@
+#boxTitle {
+    display: flex;
+    max-width: auto;
+    max-height:55px;
+    min-width: auto;
+    min-height:55px;
+    border-radius: 18px;
+    backdrop-filter: contrast(80%) opacity(35%) blur(5px);
+    box-shadow: 0.2rem 0.6rem 1rem -0.4rem rgba(0, 0, 0, 0.35), inset 0 0 8px 0px #ffffff36, inset 0 0 20px 4px #ffffff26, inset 0 4px 10px #11111a0d, inset 0 8px 24px #11111a0d, inset 0 6px 56px #11111a0d;
+    padding: 10px;
+    margin: 10px 5px 15px 5px;
+    align-content: center;
+}
+
+#projectIndex {
+    position: relative;
+    overflow: auto;
+    border: 2px solid rgba(96,96,96,0.4);
+    border-radius: 5px; 
+    box-shadow: rgba(0, 0, 0, 0.5) 0rem 0.3rem 1.2rem -0.3rem;
+    padding: 5px;
+    max-width: 300px;
+    max-height: 425px;
+    height: 425px;
+    width: 290px;
+    background: repeating-linear-gradient(55deg,#523514 25%,transparent 25%,transparent 75%,#462d11 75%,#462d11),repeating-linear-gradient(55deg,#462d11 25%,#3f280f 25%,#3f280f 75%,#462d11 75%,#462d11);
+    background-size: 96px 96px;
+    background-position: 0 0, 48px 48px;
+    box-sizing: border-box;
+    scrollbar-width: none; 
+    float: left;
+    margin: 0px 10px 10px 10px;
+}
+
+#indexLinks {
+    max-width: 240px;
+    max-height: 48px;
+    width: stretch;
+    height: stretch;
+    padding: 12px 10px 12px 12px;
+    margin: 5px 10px 5px 10px;
+    background: none;
+    text-decoration: none;
+    font-weight: bolder;
+    font-size: 16px;
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0.2rem 0.6rem 0.8rem -0.4rem rgba(0, 0, 0, 0.35), inset 0 0 9px 0.5px #ffffff12, inset 0 0 16px 4px #ffffff17, inset 0 4px 10px #11111a0d, inset 0 8px 24px #11111a0d, inset 0 6px 56px #11111a0d;
+    text-align: left; 
+    backdrop-filter: blur(2px);
+}
+
+#indexLinks:hover {
+    background-color: rgba(41, 59, 57, 0.05);
+    box-shadow: 0.2rem 0.6rem 0.8rem -0.4rem rgba(28, 28, 28, 0.55), inset 0 0 6px 0.5px #72727236, inset 0 0 14px 6px #72727226, inset 0 14px 10px #11111a0d, inset 0 8px 24px #11111a0d, inset 0 6px 56px #11111a0d;
+}
+
+#indexLinks:active {
+    background-color: rgba(41, 59, 57, 0.1);
+    box-shadow: 0rem 0rem 0rem 0rem rgba(0, 0, 0, 0), inset 0 0 4px 0.5px #72727236, inset 0 0 14px 4px #72727226, inset 0 4px 10px #11111a0d, inset 0 8px 24px #11111a0d, inset 0 6px 56px #11111a0d;
+}
+
+#overviewImage {
+    max-width: 100px;
+    float: left;
+    margin: 5px 15px 5px 0px;
+    border-radius: 60px;
+}
+
+#projectInfo {
+    position: relative;
+    overflow: auto;
+    margin: 40px auto 10px auto;
+    border: 2px solid rgba(96,96,96,0.4);
+    border-radius: 5px; 
+    box-shadow: 0.2rem 0.6rem 0.8rem -0.4rem rgba(0, 0, 0, 0.1);
+    padding: 10px;
+    max-width:770px; /* might make 1200px */
+    max-height:650px;
+    height: max-content;
+    background: repeating-linear-gradient(55deg,#523514 25%,transparent 25%,transparent 75%,#462d11 75%,#462d11),repeating-linear-gradient(55deg,#462d11 25%,#3f280f 25%,#3f280f 75%,#462d11 75%,#462d11);
+    background-size: 96px 96px;
+    background-position: 0 0, 48px 48px;
+    top:0;
+    bottom:0;
+    left:0;
+    right:0;
+}
+
+#projectImages {
+    display: flex;
+    max-height: 450px;
+    max-width: 250px; 
+    float: right; 
+    position: relative; 
+    margin: auto; 
+    flex-wrap: wrap;
+}
+
+.projectHScreenshots {
+    margin: 0px 5px 10px 15px;
+    max-height: 140px;
+    max-width: 230px;
+}
+
+.projectVScreenshots {
+    margin: 0px 10px 10px 15px;
+    max-height: 210px;
+    max-width: 110px;
+}
+
+#projectLinks {
+    max-width: 190px;
+    max-height: 50px;
+    min-width: 190px;
+    min-height: auto;
+    padding: 12px 45px 12px 10px;
+    margin: 10px 5px 10px 10px;
+    float: left;
+    background-color: rgba(56, 48, 23, 0.2);
+    text-decoration: none;
+    font-weight: bolder;
+    font-size: 16px;
+    border-radius: 10px;
+    box-shadow: 0.2rem 0.6rem 0.8rem -0.4rem rgba(0, 0, 0, 0.35), inset 0 0 9px 0.5px #ffffff12, inset 0 0 18px 4px #ffffff17, inset 0 4px 10px #11111a0d, inset 0 8px 24px #11111a0d, inset 0 6px 56px #11111a0d;
+    backdrop-filter: blur(2px);
+}
+
+#projectLinks:hover {
+    background-color: rgba(56, 48, 23, 0.35);
+    box-shadow: 0.2rem 0.6rem 0.8rem -0.4rem rgba(28, 28, 28, 0.55), inset 0 0 6px 0.5px #72727236, inset 0 0 12px 6px #72727226, inset 0 14px 10px #11111a0d, inset 0 8px 24px #11111a0d, inset 0 6px 56px #11111a0d;
+}
+
+#projectLinks:active {
+    background-color: rgba(56, 48, 23, 0.2);
+    box-shadow: 0rem 0rem 0rem 0rem rgba(0, 0, 0, 0), inset 0 0 4px 0.5px #72727236, inset 0 0 16px 4px #72727226, inset 0 4px 10px #11111a0d, inset 0 8px 24px #11111a0d, inset 0 6px 56px #11111a0d;
+}
+
+h3 {
+    margin: 5px 5px 5px 10px;
+    font-size: 15px;
+    pointer-events: none;
+}

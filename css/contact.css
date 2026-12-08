@@ -1,0 +1,51 @@
+.contactInfo {
+    max-height: 316px;
+    height: stretch;
+    max-width: 430px;
+    min-width: stretch;
+    background: repeating-linear-gradient(55deg,#523514 25%,transparent 25%,transparent 75%,#462d11 75%,#462d11),repeating-linear-gradient(55deg,#462d11 25%,#3f280f 25%,#3f280f 75%,#462d11 75%,#462d11);
+    background-size: 96px 96px;
+    background-position: 0 0, 48px 48px;
+    box-sizing: border-box;
+    margin: 0px 20px 20px auto;
+    scrollbar-width: none;
+}
+
+.contactText {
+    margin: 10px 0px 10px 20px;
+}
+
+.contactIcons {
+    text-decoration: none;
+    max-height: 50px;
+    max-width: 50px;
+}
+
+.cvBox {
+    max-width: 435px;
+    max-height: 625px;
+    height: 625px;
+    width: 435px;
+    background: repeating-linear-gradient(55deg,#523514 25%,transparent 25%,transparent 75%,#462d11 75%,#462d11),repeating-linear-gradient(55deg,#462d11 25%,#3f280f 25%,#3f280f 75%,#462d11 75%,#462d11);
+    background-size: 96px 96px;
+    background-position: 0 0, 48px 48px;
+    box-sizing: border-box;
+    margin: 0px auto 20px 10px;
+    scrollbar-width: thin;
+}
+
+.socialsBox {
+    max-height: 290px;
+}
+
+.socialsContainer {
+    display:flex; 
+    max-width:180px; 
+    flex-wrap: wrap;
+    margin: 20px 0px 20px 15px;
+}
+
+a {
+    font-size: 20px;
+    color: rgb(233, 223, 211);
+}
